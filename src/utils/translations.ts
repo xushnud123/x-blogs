@@ -4,6 +4,7 @@ import type { Locale } from './site';
 const translations: Record<string, readonly [string, string]> = {
   'Xushnudbek Raimov': ['Xushnudbek Raimov', 'Хушнудбек Раимов'],
   Home: ['Bosh sahifa', 'Главная'],
+  'Say hello to Clover': ['Clover bilan salomlashing', 'Поздороваться с Кловером'],
   Breadcrumb: ['Sahifa yo‘li', 'Навигационная цепочка'],
   'View project': ['Loyihani ko‘rish', 'Подробнее о проекте'],
   'Selected projects': ['Tanlangan loyihalar', 'Избранные проекты'],

@@ -20,6 +20,7 @@
     "@vercel/speed-insights": "^1.1.0",
     "@xpd/tailwind-3dtransforms": "^1.0.3",
     "autoprefixer": "^10.4.20",
+    "bot-avatars": "0.2.2",
     "class-variance-authority": "^0.7.1",
     "classnames": "^2.5.1",
     "clsx": "^2.1.1",

@@ -7,6 +7,7 @@ import { useLanguage } from '../language-provider';
 import { Reveal } from '../motion/motion';
 import Experience from '../experience/experience';
 import StartProject from '../start-project/start-project';
+import Clover from './clover';
 
 const interests = [
   {
@@ -50,10 +51,15 @@ export default function About() {
               <br />
               <span>{t('the projects.')}</span>
             </h1>
-            <p className="about-lead">{t('A developer, always learning.')}</p>
-            <Link className="text-link" href={`${localePath(locale)}#Work`}>
-              {t('Back to work')}
-            </Link>
+            <div className="about-companion-row">
+              <Clover />
+              <div>
+                <p className="about-lead">{t('A developer, always learning.')}</p>
+                <Link className="text-link" href={`${localePath(locale)}#Work`}>
+                  {t('Back to work')}
+                </Link>
+              </div>
+            </div>
           </Reveal>
           <Reveal className="about-portrait" delay={0.08}>
             <Image src="/images/hero/image 2 (1).svg" alt="" width={480} height={480} priority />
