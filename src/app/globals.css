@@ -264,12 +264,12 @@ button svg {
 }
 .portrait-pill img {
   position: absolute;
-  width: 76%;
-  height: 123%;
-  object-fit: contain;
-  object-position: center top;
-  left: 12%;
-  top: 7%;
+  width: auto;
+  max-width: none;
+  height: 158%;
+  left: 50%;
+  top: -2%;
+  transform: translateX(-50%);
 }
 .hero-bottom {
   display: flex;
@@ -1731,22 +1731,19 @@ button svg {
   margin-bottom: 12px;
 }
 .about-portrait {
-  background: var(--about-portrait);
-  border-radius: 50% 50% 28px 28px;
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  aspect-ratio: 1;
+  min-width: 0;
+  text-align: center;
 }
 .about-portrait img {
-  width: 85%;
-  height: 86%;
-  object-fit: contain;
+  width: 100%;
+  height: auto;
+  background: var(--about-portrait);
+  border-radius: 50% 50% 28px 28px;
 }
 .about-portrait > span {
+  display: block;
+  margin-top: 12px;
   font-size: 15px;
-  padding-bottom: 20px;
 }
 .about-approach {
   display: grid;

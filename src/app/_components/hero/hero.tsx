@@ -26,7 +26,15 @@ export default function Hero() {
         </span>
         <span className="title-line title-line-bottom">
           <motion.span className="portrait-pill" {...entrance(0.16)}>
-            <Image src="/images/hero/image 2 (1).svg" alt="" width={130} height={130} priority />
+            <Image
+              src="/images/hero/xushnudbek-raimov.png"
+              alt=""
+              width={200}
+              height={200}
+              sizes="(max-width: 760px) 22vw, (max-width: 1440px) 14vw, 200px"
+              quality={85}
+              priority
+            />
           </motion.span>
           <motion.span {...entrance(0.22)}>Raimov.</motion.span>
         </span>

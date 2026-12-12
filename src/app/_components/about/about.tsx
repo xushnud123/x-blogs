@@ -62,7 +62,15 @@ export default function About() {
             </div>
           </Reveal>
           <Reveal className="about-portrait" delay={0.08}>
-            <Image src="/images/hero/image 2 (1).svg" alt="" width={480} height={480} priority />
+            <Image
+              src="/images/hero/xushnudbek-raimov.png"
+              alt=""
+              width={1254}
+              height={1254}
+              sizes="(max-width: 440px) calc(100vw - 40px), (max-width: 760px) 400px, (max-width: 1440px) 36vw, 510px"
+              quality={85}
+              priority
+            />
             <span>Xushnudbek Raimov</span>
           </Reveal>
         </div>
